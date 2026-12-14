@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ticket Summarizer</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="layout">
+    <header class="header">
+      <h1>Ticket Summarizer</h1>
+      <p class="subtitle">Paste a support ticket to get a summary, category and priority.</p>
+    </header>
+
+    <section class="panel" aria-labelledby="input-heading">
+      <h2 id="input-heading" class="visually-hidden">Ticket</h2>
+      <form id="summarize-form" data-testid="summarize-form" novalidate>
+        <label for="ticket-input" class="label">Ticket text</label>
+        <textarea id="ticket-input" data-testid="ticket-input" rows="8"
+          placeholder="e.g. I was charged twice for my subscription this month…"></textarea>
+        <div class="form-row">
+          <p id="input-error" class="input-error" data-testid="input-error" role="alert" hidden></p>
+          <span class="char-counter" data-testid="char-counter" aria-live="polite">0 / 5000</span>
+        </div>
+        <button type="submit" id="summarize-button" data-testid="summarize-button" class="button">
+          <span class="button-label">Summarize</span>
+          <span class="spinner" data-testid="loading-indicator" aria-hidden="true" hidden></span>
+        </button>
+      </form>
+    </section>
+
+    <p class="error-banner" data-testid="error-message" role="alert" hidden></p>
+
+    <section class="panel result-card" data-testid="result-card" aria-labelledby="result-heading" hidden>
+      <h2 id="result-heading" class="section-title">Result</h2>
+      <p class="result-summary" data-testid="result-summary"></p>
+      <div class="badges">
+        <span class="badge" data-testid="result-category"></span>
+        <span class="badge" data-testid="result-priority"></span>
+        <span class="badge badge-muted" data-testid="result-language"></span>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="history-heading">
+      <div class="history-header">
+        <h2 id="history-heading" class="section-title">History</h2>
+        <button type="button" class="link-button" data-testid="clear-history">Clear</button>
+      </div>
+      <p class="muted" data-testid="history-empty">No tickets summarized yet.</p>
+      <ol class="history-list" data-testid="history-list"></ol>
+    </section>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

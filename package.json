@@ -1,0 +1,37 @@
+{
+  "name": "ticket-summarizer-qa",
+  "version": "1.0.0",
+  "description": "AI ticket summarizer built as a QA showcase: Playwright, LLM evals, pytest, Docker, CI",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx watch app/server.ts",
+    "start": "node dist/server.js",
+    "build": "tsc && cp -r app/public app/fixtures dist/",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.75.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

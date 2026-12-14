@@ -1,0 +1,62 @@
+[
+  {
+    "id": "billing-double-charge",
+    "ticketText": "Hi, I was charged twice for my Pro subscription this month. I see two payments of $29 on my card statement dated March 3rd. Can you refund the duplicate charge please?",
+    "response": {
+      "summary": "Customer was charged twice ($29 each) for the Pro subscription on March 3rd and asks for a refund of the duplicate payment.",
+      "category": "billing",
+      "priority": "medium",
+      "language": "en"
+    }
+  },
+  {
+    "id": "bug-export-csv",
+    "ticketText": "When I click Export to CSV on the Reports page nothing happens. No file downloads and no error shows. I tried Chrome and Firefox. It worked fine last week.",
+    "response": {
+      "summary": "Export to CSV on the Reports page silently fails in Chrome and Firefox; it worked last week.",
+      "category": "bug",
+      "priority": "medium",
+      "language": "en"
+    }
+  },
+  {
+    "id": "feature-dark-mode",
+    "ticketText": "Would love to see a dark mode option in the dashboard. I work late and the bright white screen is hard on my eyes. Is this on your roadmap?",
+    "response": {
+      "summary": "Customer requests a dark mode for the dashboard and asks if it is on the roadmap.",
+      "category": "feature_request",
+      "priority": "low",
+      "language": "en"
+    }
+  },
+  {
+    "id": "account-change-email",
+    "ticketText": "I need to change the email address on my account from my old work email to my personal one. I no longer have access to the old inbox. How can I do this?",
+    "response": {
+      "summary": "Customer wants to change the account email to a personal address but has lost access to the old work inbox.",
+      "category": "account",
+      "priority": "medium",
+      "language": "en"
+    }
+  },
+  {
+    "id": "other-office-hours",
+    "ticketText": "Hello, what are your support team's working hours? I'm in Tel Aviv and want to know when I can reach someone by phone.",
+    "response": {
+      "summary": "Customer in Tel Aviv asks for the support team's working hours for phone contact.",
+      "category": "other",
+      "priority": "low",
+      "language": "en"
+    }
+  },
+  {
+    "id": "bug-urgent-outage",
+    "ticketText": "URGENT: Our whole team cannot log in since 9am. Every login returns 'Internal Server Error'. 40 people are blocked and we have a client demo in one hour!",
+    "response": {
+      "summary": "All 40 team members cannot log in since 9am due to an Internal Server Error, blocking a client demo in one hour.",
+      "category": "bug",
+      "priority": "urgent",
+      "language": "en"
+    }
+  }
+]
